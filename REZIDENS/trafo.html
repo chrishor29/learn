@@ -880,9 +880,11 @@
 
 <details open><summary class="mainTitle">donorvizsgálat - ovsz + gyak</summary>
 	<li>progress</li><ul>
+		<li>jegyzetek</li>
 		<li>kérdőív kidolgozás befejezése</li>
 		<li>országok főbbeket tudjam</li>
 		<li>gyógyszereket tudjam ➜ csoportokat; nsaidokat</li>
+		<li>szövődmények és ellátásuk</li>
 	</ul>
 	
 	<details class="kerdes"><summary class="status">sablon</summary>
@@ -953,13 +955,18 @@
 			<li>ha valahol rosszat X-elt, akkor azt áthúzom, és be X-elem a másikat, majd aláíratom vele</li>
 		</ul>
 		<li>'kötelező kérdések' ➜ ha nem jelölte be őket, akkor is</li><ul>
-			<li><span class="bgYellow">„Járt-e külföldön?”</span> (ha bejelölte, akkor értelemszerűen kihagyom és ugrok az európán kívül kérdésre..)</li><ul>
-			  <span class="bgYellow">„Európán kívül?”</span>
-				<li>ha csak Európában ➜ <span class="bgBlue">„utóbbi 1 hónapban?”</span></li><ul>
-					<li>ha igen ➜ Ukrajna, Moldova, Fro és olasz stb. kizárás</li>
-					<li>ha nem ➜ beírom: „EU, több mint 1 hónapja”</li>
+			<li><span class="bgYellow">„Járt-e külföldön Európán kívül?”</span> (ha bejelölte, akkor értelemszerűen kihagyom és ugrok az európán kívül kérdésre..)</li><ul>
+				<li>ha nem ➜ <span class="bgBlue">„Mikor volt utoljára külföldön?”</span></li><ul>
+					<li>ha > 1 hónap ➜ beírom: „EU, több mint 1 hónapja”</li>
+					<li>ha &lt; 1 hónap ➜ „Hol volt egy hónapon belül?” ➜  Ukrajna, Moldova, Fro és olasz <span class="bgPink">stb. kizárás</span></li>
 				</ul>
-				<li>ha másutt ➜ „Hol? Mikor?” <span class="bgPink">...</span></li>
+				<li>ha igen ➜ „Hol? Mikor?” <span class="bgPink">...</span></li><ul>
+					<span class="bgPink">1 hónapon belül volt-e
+						kína, japán, ausztrália, egyiptom...
+					6 hónapon belül volt-e
+						trópusi...</span>
+				</ul>
+				<div class="fsMini">jegyzet készítésekor működött a <abbr title="időtakarékos, egyszerű">protokoll</abbr>, majd később nézzem át újra az országokat</div>
 			</ul>
 			<li><span class="bgYellow">„Van bármilyen betegsége, pl. magas vérnyomás?”</span></li><ul>
 			  ha igen,
@@ -971,9 +978,11 @@
 					<li><span class="bgPink">asdasdasd</span></li>
 				</ul>
 			</ul>
-			<li><span class="bgYellow">„Elmúlt 1 hónapban volt-e láz/hasmenés/herpes/fogkezelés”</span></li><ul>
+			<li><span class="bgYellow">„Elmúlt 1 hónapban volt-e nátha-megfázás-hurutos köhögés-láz/hasmenés/herpes/fogkezelés”</span></li><ul>
 				<li>herpes ➜ <span class="bgYellow">ajkát nézzem</span>, ha nem tudom eldönteni, akkor pozitív</li>
-				<li>láz ➜ figyeljem beszéd közben a hangját + nem-e szipog</li>
+				<li>felső légúti ➜ figyeljem beszéd közben a hangját + nem-e szipog, krahácsol</li><ul>
+					ha kétséges ➜ FiVi: megvilágítás (lobos garat?)
+				</ul>
 				<li>hasmenés ➜ ha több mint 24h / másnak a környezetében volt</li><ul>
 					ha Yersinia, Campylobacter, Salmonella, Shigella kimutatták ➜ 30 napra növelni (tünetek megszűnése után)
 				</ul>
@@ -983,7 +992,14 @@
 	  <b>zárás</b>
 		<li><span class="bgYellow">„Véradásra alkalmas”</span></li>
 		<li><span class="bgYellow">„Ide szeretnék kérni még egy aláírást, hogy a kérdőívet átbeszéltük.”</span></li>
-		<li><span class="bgYellow">„Azon az ajtón tessék kifáradni és majd szólítani fogják a sorszámával.”</span></li>
+		<li><span class="bgYellow">„A sorszámával fogják szólítani kinnt.”</span></li>
+		<li>ha először jött</li><ul>
+			<li>„A vér 6-8 perc alatt fog lefolyni.”</li>
+			<li>„Ha bármi rosszat érez közben, akkor azonnal szóljon a asszisztensnek, ők segítenek.”</li>
+			<li>(Egyen igyon utána (majd ha hazaért))</li>
+			<li>(Ne sportoljon, terhelje magát 24 óráig)</li>
+		</ul>
+		<li>ha nem evett/ivott...</li>
 		<li><span class="bgYellow">„Köszönjük, hogy eljött vért adni és minden jót kívánok.”</span></li>
 	</details>
 	<details class="kerdes"><summary class="status">vérnyomás</summary>
