@@ -1134,6 +1134,7 @@ function drawChapters(videoElem, seekBarDiv, chapters) {
 	})
 }
 
+
 function F_unloadVideos(detElem) {
 	//console.log("F_unloadVideos")
 	let allVideo = detElem.querySelectorAll('.video');
